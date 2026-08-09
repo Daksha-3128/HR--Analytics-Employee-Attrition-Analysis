@@ -17,7 +17,7 @@ Tools & Technologies
 - NumPy
 - Seaborn
 - Matplotlib
-- Google Collab
+- Google Colab
 
 Analysis Performed
 
